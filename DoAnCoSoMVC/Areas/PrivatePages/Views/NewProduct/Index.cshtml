@@ -1,0 +1,104 @@
+﻿
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Areas/PrivatePages/Views/Shared/_Layout.cshtml";
+}
+
+<section class="content-header">
+    <div class="container-fluid">
+        <div class="row mb-2">
+            <div class="col-sm-6">
+                <h1>Thông tin sản phẩm mới</h1>
+            </div>
+            <div class="col-sm-6">
+                <ol class="breadcrumb float-sm-right">
+                    <li class="breadcrumb-item"><a href="#">Trang chủ</a></li>
+                    <li class="breadcrumb-item active">Sản phẩm mới</li>
+                </ol>
+            </div>
+        </div>
+    </div><!-- /.container-fluid -->
+</section>
+
+<div class="row container-fluid">
+    <div class="col-md-6">
+        <!-- general form elements -->
+        <div class="card card-primary">
+            <div class="card-header">
+                <h3 class="card-title">Thông tin chính</h3>
+            </div>
+            <!-- /.card-header -->
+            <!-- form start -->
+            <form role="form">
+                <div class="card-body">
+                    <div class="form-group">
+                        <label for="exampleInputEmail1">Tên Sản phẩm</label>
+                        <input type="email" class="form-control" id="exampleInputEmail1" placeholder="enter">
+                    </div>
+                    <div class="form-group">
+                        <div class="form-group">
+                            <label for="ndtt">Nội dung tóm tắt</label>
+                            <textarea rows="5" class="form-control" placeholder="Enter..."></textarea>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="exampleInputEmail1">Giá bán/kg</label>
+                        <input type="text" class="form-control" id="exampleInputEmail1" placeholder="Vnđ">
+                    </div>
+                    <div class="form-group">
+                        <label for="exampleInputEmail1">Thông tin khuyến mãi</label>
+                        <input type="text" class="form-control" id="exampleInputEmail1" placeholder="Enter email">
+                    </div>
+                    <div class="row">
+                        <div class="form-group col-md-6">
+                            <label for="exampleInputEmail1">Ngày đăng</label>
+                            <input type="date" class="form-control" id="exampleInputEmail1" placeholder="">
+                        </div>
+                        <div class="form-group col-md-6">
+                            <label for="exampleInputEmail1">Tài khoản</label>
+                            <input type="text" class="form-control" id="exampleInputEmail1" placeholder="">
+                        </div>
+                    </div>
+                    <div class="form-check">
+                        <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                        <label class="form-check-label" for="exampleCheck1">Kiểm duyệt sản phẩm</label>
+                    </div>
+                </div>
+                <!-- /.card-body -->
+            </form>
+        </div>
+        <!-- /.card -->
+    </div>
+
+    <div class="col-md-6">
+        <div class="card card-secondary">
+            <div class="card-header">
+                <h3 class="card-title">Hình minh họa cho sản phẩm</h3>
+
+                <div class="card-tools">
+                    <button type="button" class="btn btn-tool" data-card-widget="collapse" data-toggle="tooltip" title="Collapse">
+                        <i class="fas fa-minus"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="card-body">
+                <img style="height: 288px;" src="http://gxtanhuong.net/wp-content/uploads/2016/04/Tao001-2.jpg" />
+                <label for="exampleInputFile" style=" width: 100%;">File input</label>
+                <div class="input-group">
+                    <div class="custom-file">
+                        <input type="file" class="custom-file-input" id="exampleInputFile">
+                        <label class="custom-file-label" for="exampleInputFile">Choose file</label>
+                    </div>
+                    <div class="input-group-append">
+                        <span class="input-group-text" id="">Upload</span>
+                    </div>
+                </div>
+            </div>
+            <!-- /.card-body -->
+        </div>
+        <!-- /.card -->
+    </div>
+</div>
+<div class="card-footer" style="width: 100%">
+    <button type="submit" class="btn btn-primary" style="width: 100%; text-align: center">Submit</button>
+</div>

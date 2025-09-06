@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="8bae4915b2074c52b583030504e4a001" Name="Diagram1">
+        <EntityTypeShape EntityType="DB_BanHangOnlineMVCModel.BaiViet" Width="1.5" PointX="0.5" PointY="6.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_BanHangOnlineMVCModel.CtDonHang" Width="1.5" PointX="8.25" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_BanHangOnlineMVCModel.DangNhap" Width="1.5" PointX="5" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_BanHangOnlineMVCModel.DonHang" Width="1.5" PointX="8.625" PointY="7" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_BanHangOnlineMVCModel.KhachHang" Width="1.5" PointX="2.75" PointY="7.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_BanHangOnlineMVCModel.LoaiSP" Width="1.5" PointX="0.75" PointY="2" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_BanHangOnlineMVCModel.SanPham" Width="1.5" PointX="3" PointY="0.75" IsExpanded="true" />
+        <AssociationConnector Association="DB_BanHangOnlineMVCModel.FK__BaiViet__taiKhoa__3F466844" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_BanHangOnlineMVCModel.FK__CtDonHang__maSP__59063A47" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_BanHangOnlineMVCModel.FK__CtDonHang__soDH__5812160E" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_BanHangOnlineMVCModel.FK__DonHang__taiKhoa__5441852A" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_BanHangOnlineMVCModel.FK__SanPham__taiKhoa__49C3F6B7" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_BanHangOnlineMVCModel.FK__DonHang__maKH__534D60F1" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_BanHangOnlineMVCModel.FK__SanPham__maLoai__47DBAE45" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
